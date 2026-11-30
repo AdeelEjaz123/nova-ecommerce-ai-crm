@@ -14,7 +14,7 @@
 
 **An enterprise-grade, modern e-commerce storefront with Stripe payments, an isolated Admin Operations Portal, and a live Database-Integrated RAG AI Customer Agent.**
 
-[Features](#-key-features) • [Architecture](#-system-architecture) • [Quick Start](#-quick-start) • [Admin Portal](#-admin-portal) • [AI CRM Bot](#-rag-powered-ai-crm-engine) • [API Documentation](#-api-endpoints)
+[Features](#-key-features) • [Architecture](#-system-architecture) • [📖 Full System Documentation](PROJECT_DOCUMENTATION.md) • [Quick Start](#-quick-start) • [Admin Portal](#-admin-portal) • [AI CRM Bot](#-rag-powered-ai-crm-engine) • [API Documentation](#-api-endpoints)
 
 </div>
 
@@ -75,7 +75,8 @@
 ecommerce/
 ├── docker-compose.yml          # PostgreSQL 16 container definition
 ├── DELIVERY_ISSUES_POLICY.md   # Seed store delivery & delays resolution policy
-├── README.md                   # Project documentation
+├── PROJECT_DOCUMENTATION.md    # Exhaustive architecture, flow & interview documentation
+├── README.md                   # Project overview and quickstart guide
 ├── start_all.bat               # 1-Click startup for both Backend & Frontend
 ├── stop_all.bat                # 1-Click shutdown for all services
 ├── start_admin.bat             # 1-Click launcher opening directly to /admin
